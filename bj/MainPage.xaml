@@ -8,7 +8,10 @@
             Padding="30,0"
             Spacing="25">
 
-
+            <Image
+    x:Name="CardImage"
+    HeightRequest="200"
+    HorizontalOptions="Center"/>
 
             <Label
                 x:Name="RandomCard"

@@ -11,8 +11,9 @@ namespace bj
         }
         private void PullRandomCard_Clicked(object sender, EventArgs e)
         {
-            card card = new card();
+            Card card = new Card();
             RandomCard.Text = card.ToString();
+            CardImage.Source = ImageSource.FromFile(card.GetFileName());
         }
     }
 }
